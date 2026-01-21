@@ -1,0 +1,1588 @@
+déc. 09, 2025 6:14:36 PM Executeur main
+INFO: Démarrage Executeur (PID = 8608)
+déc. 09, 2025 6:14:36 PM Executeur main
+INFO: Connecté à rmi://10.62.10.5:2012/Machine1
+déc. 09, 2025 6:14:36 PM Executeur main
+INFO: Connecté à rmi://10.62.10.3:2002/Machine2
+déc. 09, 2025 6:14:36 PM Executeur main
+INFO: Connecté à rmi://10.62.10.4:2003/Machine3
+déc. 09, 2025 6:14:36 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:36 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:36 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:36 PM Executeur runLoop
+INFO: STAT: committed=1 / total=1
+déc. 09, 2025 6:14:38 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:38 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:38 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:38 PM Executeur runLoop
+INFO: STAT: committed=2 / total=2
+déc. 09, 2025 6:14:40 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:40 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:40 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:40 PM Executeur runLoop
+INFO: STAT: committed=3 / total=3
+déc. 09, 2025 6:14:42 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:42 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:42 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:42 PM Executeur runLoop
+INFO: STAT: committed=4 / total=4
+déc. 09, 2025 6:14:44 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:44 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:44 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:44 PM Executeur runLoop
+INFO: STAT: committed=5 / total=5
+déc. 09, 2025 6:14:46 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:46 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:46 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:46 PM Executeur runLoop
+INFO: STAT: committed=6 / total=6
+déc. 09, 2025 6:14:48 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:48 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:48 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:48 PM Executeur runLoop
+INFO: STAT: committed=7 / total=7
+déc. 09, 2025 6:14:50 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:50 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:50 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:50 PM Executeur runLoop
+INFO: STAT: committed=8 / total=8
+déc. 09, 2025 6:14:52 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:52 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:52 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:52 PM Executeur runLoop
+INFO: STAT: committed=9 / total=9
+déc. 09, 2025 6:14:54 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:14:54 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:54 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:54 PM Executeur runLoop
+INFO: STAT: committed=10 / total=10
+déc. 09, 2025 6:14:56 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:56 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:56 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:56 PM Executeur runLoop
+INFO: STAT: committed=11 / total=11
+déc. 09, 2025 6:14:58 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:14:58 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:58 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:14:58 PM Executeur runLoop
+INFO: STAT: committed=12 / total=12
+déc. 09, 2025 6:15:00 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:00 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:00 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:00 PM Executeur runLoop
+INFO: STAT: committed=13 / total=13
+déc. 09, 2025 6:15:02 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:02 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:02 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:02 PM Executeur runLoop
+INFO: STAT: committed=14 / total=14
+déc. 09, 2025 6:15:04 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:04 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:04 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:04 PM Executeur runLoop
+INFO: STAT: committed=15 / total=15
+déc. 09, 2025 6:15:06 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:06 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:06 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:06 PM Executeur runLoop
+INFO: STAT: committed=16 / total=16
+déc. 09, 2025 6:15:08 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:08 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:08 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:08 PM Executeur runLoop
+INFO: STAT: committed=17 / total=17
+déc. 09, 2025 6:15:10 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:10 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:10 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:10 PM Executeur runLoop
+INFO: STAT: committed=18 / total=18
+déc. 09, 2025 6:15:12 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:12 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:12 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:12 PM Executeur runLoop
+INFO: STAT: committed=19 / total=19
+déc. 09, 2025 6:15:14 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:14 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:14 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:14 PM Executeur runLoop
+INFO: STAT: committed=20 / total=20
+déc. 09, 2025 6:15:16 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:16 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:16 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:16 PM Executeur runLoop
+INFO: STAT: committed=21 / total=21
+déc. 09, 2025 6:15:18 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:18 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:18 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:18 PM Executeur runLoop
+INFO: STAT: committed=22 / total=22
+déc. 09, 2025 6:15:20 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:20 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:20 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:20 PM Executeur runLoop
+INFO: STAT: committed=23 / total=23
+déc. 09, 2025 6:15:22 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:22 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:23 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:23 PM Executeur runLoop
+INFO: STAT: committed=24 / total=24
+déc. 09, 2025 6:15:25 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:25 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:25 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:25 PM Executeur runLoop
+INFO: STAT: committed=25 / total=25
+déc. 09, 2025 6:15:27 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:27 PM Executeur runLoop
+INFO: STAT: committed=26 / total=26
+déc. 09, 2025 6:15:29 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:29 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:29 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:29 PM Executeur runLoop
+INFO: STAT: committed=27 / total=27
+déc. 09, 2025 6:15:31 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:31 PM Executeur runLoop
+INFO: STAT: committed=28 / total=28
+déc. 09, 2025 6:15:33 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:33 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:33 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:33 PM Executeur runLoop
+INFO: STAT: committed=29 / total=29
+déc. 09, 2025 6:15:35 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:35 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:35 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:35 PM Executeur runLoop
+INFO: STAT: committed=30 / total=30
+déc. 09, 2025 6:15:37 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:37 PM Executeur runLoop
+INFO: STAT: committed=31 / total=31
+déc. 09, 2025 6:15:39 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:39 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:39 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:39 PM Executeur runLoop
+INFO: STAT: committed=32 / total=32
+déc. 09, 2025 6:15:41 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:41 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:41 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:41 PM Executeur runLoop
+INFO: STAT: committed=33 / total=33
+déc. 09, 2025 6:15:43 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:43 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:43 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:43 PM Executeur runLoop
+INFO: STAT: committed=34 / total=34
+déc. 09, 2025 6:15:45 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:45 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:45 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:45 PM Executeur runLoop
+INFO: STAT: committed=35 / total=35
+déc. 09, 2025 6:15:47 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:47 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:47 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:47 PM Executeur runLoop
+INFO: STAT: committed=36 / total=36
+déc. 09, 2025 6:15:49 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:49 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:49 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:49 PM Executeur runLoop
+INFO: STAT: committed=37 / total=37
+déc. 09, 2025 6:15:51 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:51 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:51 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:51 PM Executeur runLoop
+INFO: STAT: committed=38 / total=38
+déc. 09, 2025 6:15:53 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:53 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:53 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:53 PM Executeur runLoop
+INFO: STAT: committed=39 / total=39
+déc. 09, 2025 6:15:55 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:55 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:55 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:55 PM Executeur runLoop
+INFO: STAT: committed=40 / total=40
+déc. 09, 2025 6:15:57 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:15:57 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:57 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:57 PM Executeur runLoop
+INFO: STAT: committed=41 / total=41
+déc. 09, 2025 6:15:59 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:15:59 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:59 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:15:59 PM Executeur runLoop
+INFO: STAT: committed=42 / total=42
+déc. 09, 2025 6:16:01 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:01 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:01 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:01 PM Executeur runLoop
+INFO: STAT: committed=43 / total=43
+déc. 09, 2025 6:16:03 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:03 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:03 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:03 PM Executeur runLoop
+INFO: STAT: committed=44 / total=44
+déc. 09, 2025 6:16:05 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:05 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:05 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:05 PM Executeur runLoop
+INFO: STAT: committed=45 / total=45
+déc. 09, 2025 6:16:07 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:07 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:07 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:07 PM Executeur runLoop
+INFO: STAT: committed=46 / total=46
+déc. 09, 2025 6:16:09 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:09 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:09 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:09 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:09 PM Executeur runLoop
+INFO: STAT: committed=46 / total=47
+déc. 09, 2025 6:16:11 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:11 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:11 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:11 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:11 PM Executeur runLoop
+INFO: STAT: committed=46 / total=48
+déc. 09, 2025 6:16:13 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:13 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:13 PM Executeur runLoop
+INFO: STAT: committed=46 / total=49
+déc. 09, 2025 6:16:15 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:15 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:15 PM Executeur runLoop
+INFO: STAT: committed=46 / total=50
+déc. 09, 2025 6:16:17 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:17 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:17 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:17 PM Executeur runLoop
+INFO: STAT: committed=47 / total=51
+déc. 09, 2025 6:16:19 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:19 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:19 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:19 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:19 PM Executeur runLoop
+INFO: STAT: committed=47 / total=52
+déc. 09, 2025 6:16:21 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:21 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:21 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:21 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:21 PM Executeur runLoop
+INFO: STAT: committed=47 / total=53
+déc. 09, 2025 6:16:23 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:23 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:23 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:23 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:23 PM Executeur runLoop
+INFO: STAT: committed=47 / total=54
+déc. 09, 2025 6:16:25 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:25 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:25 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:25 PM Executeur runLoop
+INFO: STAT: committed=48 / total=55
+déc. 09, 2025 6:16:27 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:27 PM Executeur runLoop
+INFO: STAT: committed=49 / total=56
+déc. 09, 2025 6:16:29 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:29 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:29 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:29 PM Executeur runLoop
+INFO: STAT: committed=50 / total=57
+déc. 09, 2025 6:16:31 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:31 PM Executeur runLoop
+INFO: STAT: committed=51 / total=58
+déc. 09, 2025 6:16:33 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:33 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:33 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:33 PM Executeur runLoop
+INFO: STAT: committed=52 / total=59
+déc. 09, 2025 6:16:35 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:35 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:35 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:35 PM Executeur runLoop
+INFO: STAT: committed=53 / total=60
+déc. 09, 2025 6:16:37 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:37 PM Executeur runLoop
+INFO: STAT: committed=54 / total=61
+déc. 09, 2025 6:16:39 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:39 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:39 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:39 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:39 PM Executeur runLoop
+INFO: STAT: committed=54 / total=62
+déc. 09, 2025 6:16:41 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:41 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:41 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:41 PM Executeur runLoop
+INFO: STAT: committed=55 / total=63
+déc. 09, 2025 6:16:43 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:43 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:43 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:43 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:43 PM Executeur runLoop
+INFO: STAT: committed=55 / total=64
+déc. 09, 2025 6:16:45 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:45 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:45 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:45 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:45 PM Executeur runLoop
+INFO: STAT: committed=55 / total=65
+déc. 09, 2025 6:16:47 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:47 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:47 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:47 PM Executeur runLoop
+INFO: STAT: committed=56 / total=66
+déc. 09, 2025 6:16:49 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:49 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:49 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:49 PM Executeur runLoop
+INFO: STAT: committed=57 / total=67
+déc. 09, 2025 6:16:51 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:51 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:51 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:51 PM Executeur runLoop
+INFO: STAT: committed=58 / total=68
+déc. 09, 2025 6:16:53 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:53 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:53 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:53 PM Executeur runLoop
+INFO: STAT: committed=59 / total=69
+déc. 09, 2025 6:16:55 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:55 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:55 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:55 PM Executeur runLoop
+INFO: STAT: committed=60 / total=70
+déc. 09, 2025 6:16:57 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:16:57 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:16:57 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:57 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:16:57 PM Executeur runLoop
+INFO: STAT: committed=60 / total=71
+déc. 09, 2025 6:16:59 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:16:59 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:59 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:16:59 PM Executeur runLoop
+INFO: STAT: committed=61 / total=72
+déc. 09, 2025 6:17:01 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:01 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:01 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:01 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:01 PM Executeur runLoop
+INFO: STAT: committed=61 / total=73
+déc. 09, 2025 6:17:03 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:03 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:03 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:03 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:03 PM Executeur runLoop
+INFO: STAT: committed=61 / total=74
+déc. 09, 2025 6:17:05 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:05 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:05 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:05 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:05 PM Executeur runLoop
+INFO: STAT: committed=61 / total=75
+déc. 09, 2025 6:17:07 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:07 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:07 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:07 PM Executeur runLoop
+INFO: STAT: committed=62 / total=76
+déc. 09, 2025 6:17:09 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:09 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:09 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:09 PM Executeur runLoop
+INFO: STAT: committed=63 / total=77
+déc. 09, 2025 6:17:11 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:11 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:11 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:11 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:11 PM Executeur runLoop
+INFO: STAT: committed=63 / total=78
+déc. 09, 2025 6:17:13 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:13 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:13 PM Executeur runLoop
+INFO: STAT: committed=63 / total=79
+déc. 09, 2025 6:17:15 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:15 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:15 PM Executeur runLoop
+INFO: STAT: committed=63 / total=80
+déc. 09, 2025 6:17:17 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:17 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:17 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:17 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:17 PM Executeur runLoop
+INFO: STAT: committed=63 / total=81
+déc. 09, 2025 6:17:19 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:19 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:19 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:19 PM Executeur runLoop
+INFO: STAT: committed=64 / total=82
+déc. 09, 2025 6:17:21 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:21 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:21 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:21 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:21 PM Executeur runLoop
+INFO: STAT: committed=64 / total=83
+déc. 09, 2025 6:17:23 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:23 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:23 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:23 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:23 PM Executeur runLoop
+INFO: STAT: committed=64 / total=84
+déc. 09, 2025 6:17:25 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:25 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:25 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:25 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:25 PM Executeur runLoop
+INFO: STAT: committed=64 / total=85
+déc. 09, 2025 6:17:27 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:27 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:27 PM Executeur runLoop
+INFO: STAT: committed=65 / total=86
+déc. 09, 2025 6:17:29 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:29 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:29 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:29 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:29 PM Executeur runLoop
+INFO: STAT: committed=65 / total=87
+déc. 09, 2025 6:17:31 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:31 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:31 PM Executeur runLoop
+INFO: STAT: committed=66 / total=88
+déc. 09, 2025 6:17:33 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:33 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:33 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:33 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:33 PM Executeur runLoop
+INFO: STAT: committed=66 / total=89
+déc. 09, 2025 6:17:35 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:35 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:35 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:35 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:35 PM Executeur runLoop
+INFO: STAT: committed=66 / total=90
+déc. 09, 2025 6:17:37 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:37 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:37 PM Executeur runLoop
+INFO: STAT: committed=67 / total=91
+déc. 09, 2025 6:17:39 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:39 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:39 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:39 PM Executeur runLoop
+INFO: STAT: committed=68 / total=92
+déc. 09, 2025 6:17:41 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:41 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:41 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:41 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:41 PM Executeur runLoop
+INFO: STAT: committed=68 / total=93
+déc. 09, 2025 6:17:43 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:43 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:43 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:43 PM Executeur runLoop
+INFO: STAT: committed=69 / total=94
+déc. 09, 2025 6:17:45 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:17:45 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:45 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:17:45 PM Executeur runLoop
+INFO: STAT: committed=70 / total=95
+déc. 09, 2025 6:17:47 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:47 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:47 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:47 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:47 PM Executeur runLoop
+INFO: STAT: committed=70 / total=96
+déc. 09, 2025 6:17:49 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:49 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:49 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:49 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:49 PM Executeur runLoop
+INFO: STAT: committed=70 / total=97
+déc. 09, 2025 6:17:51 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:51 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:51 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:51 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:51 PM Executeur runLoop
+INFO: STAT: committed=70 / total=98
+déc. 09, 2025 6:17:53 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:53 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:53 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:53 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:53 PM Executeur runLoop
+INFO: STAT: committed=70 / total=99
+déc. 09, 2025 6:17:55 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:55 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:55 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:55 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:55 PM Executeur runLoop
+INFO: STAT: committed=70 / total=100
+déc. 09, 2025 6:17:57 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:57 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:57 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:57 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:57 PM Executeur runLoop
+INFO: STAT: committed=70 / total=101
+déc. 09, 2025 6:17:59 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:17:59 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:17:59 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:59 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:17:59 PM Executeur runLoop
+INFO: STAT: committed=70 / total=102
+déc. 09, 2025 6:18:01 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:01 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:01 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:01 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:01 PM Executeur runLoop
+INFO: STAT: committed=70 / total=103
+déc. 09, 2025 6:18:03 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:03 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:03 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:03 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:03 PM Executeur runLoop
+INFO: STAT: committed=70 / total=104
+déc. 09, 2025 6:18:05 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:05 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:05 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:05 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:05 PM Executeur runLoop
+INFO: STAT: committed=70 / total=105
+déc. 09, 2025 6:18:07 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:07 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:07 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:07 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:07 PM Executeur runLoop
+INFO: STAT: committed=70 / total=106
+déc. 09, 2025 6:18:09 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:09 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:09 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:09 PM Executeur runLoop
+INFO: STAT: committed=71 / total=107
+déc. 09, 2025 6:18:11 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:11 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:11 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:11 PM Executeur runLoop
+INFO: STAT: committed=72 / total=108
+déc. 09, 2025 6:18:13 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:13 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:13 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:13 PM Executeur runLoop
+INFO: STAT: committed=72 / total=109
+déc. 09, 2025 6:18:15 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:15 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:15 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:15 PM Executeur runLoop
+INFO: STAT: committed=72 / total=110
+déc. 09, 2025 6:18:17 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:17 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:17 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:17 PM Executeur runLoop
+INFO: STAT: committed=73 / total=111
+déc. 09, 2025 6:18:19 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:19 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:19 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:19 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:19 PM Executeur runLoop
+INFO: STAT: committed=73 / total=112
+déc. 09, 2025 6:18:21 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:21 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:21 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:21 PM Executeur runLoop
+INFO: STAT: committed=74 / total=113
+déc. 09, 2025 6:18:23 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:23 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:24 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:24 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:24 PM Executeur runLoop
+INFO: STAT: committed=74 / total=114
+déc. 09, 2025 6:18:26 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:26 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:26 PM Executeur runLoop
+INFO: COMMIT envoyé
+déc. 09, 2025 6:18:26 PM Executeur runLoop
+INFO: STAT: committed=75 / total=115
+déc. 09, 2025 6:18:28 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:28 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:28 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:28 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:28 PM Executeur runLoop
+INFO: STAT: committed=75 / total=116
+déc. 09, 2025 6:18:30 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:30 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:30 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:30 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:30 PM Executeur runLoop
+INFO: STAT: committed=75 / total=117
+déc. 09, 2025 6:18:32 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:32 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:32 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:32 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:32 PM Executeur runLoop
+INFO: STAT: committed=75 / total=118
+déc. 09, 2025 6:18:34 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:34 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:34 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:34 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:34 PM Executeur runLoop
+INFO: STAT: committed=75 / total=119
+déc. 09, 2025 6:18:36 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:36 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:36 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:36 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:36 PM Executeur runLoop
+INFO: STAT: committed=75 / total=120
+déc. 09, 2025 6:18:38 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:38 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:38 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:38 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:38 PM Executeur runLoop
+INFO: STAT: committed=75 / total=121
+déc. 09, 2025 6:18:40 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:40 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:40 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:40 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:40 PM Executeur runLoop
+INFO: STAT: committed=75 / total=122
+déc. 09, 2025 6:18:42 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:42 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:42 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:42 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:42 PM Executeur runLoop
+INFO: STAT: committed=75 / total=123
+déc. 09, 2025 6:18:44 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:44 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:44 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:44 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:44 PM Executeur runLoop
+INFO: STAT: committed=75 / total=124
+déc. 09, 2025 6:18:46 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:46 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:46 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:46 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:46 PM Executeur runLoop
+INFO: STAT: committed=75 / total=125
+déc. 09, 2025 6:18:48 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:48 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:48 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:48 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:48 PM Executeur runLoop
+INFO: STAT: committed=75 / total=126
+déc. 09, 2025 6:18:50 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:50 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:50 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:50 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:50 PM Executeur runLoop
+INFO: STAT: committed=75 / total=127
+déc. 09, 2025 6:18:52 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:52 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:52 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:52 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:52 PM Executeur runLoop
+INFO: STAT: committed=75 / total=128
+déc. 09, 2025 6:18:54 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:54 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:54 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:54 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:54 PM Executeur runLoop
+INFO: STAT: committed=75 / total=129
+déc. 09, 2025 6:18:56 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:18:56 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:56 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:56 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:56 PM Executeur runLoop
+INFO: STAT: committed=75 / total=130
+déc. 09, 2025 6:18:58 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:18:58 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:18:58 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:58 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:18:58 PM Executeur runLoop
+INFO: STAT: committed=75 / total=131
+déc. 09, 2025 6:19:00 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:00 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:00 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:00 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:00 PM Executeur runLoop
+INFO: STAT: committed=75 / total=132
+déc. 09, 2025 6:19:02 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:02 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:02 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:02 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:02 PM Executeur runLoop
+INFO: STAT: committed=75 / total=133
+déc. 09, 2025 6:19:04 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:04 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:04 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:04 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:04 PM Executeur runLoop
+INFO: STAT: committed=75 / total=134
+déc. 09, 2025 6:19:06 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:06 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:06 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:06 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:06 PM Executeur runLoop
+INFO: STAT: committed=75 / total=135
+déc. 09, 2025 6:19:08 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:08 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:08 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:08 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:08 PM Executeur runLoop
+INFO: STAT: committed=75 / total=136
+déc. 09, 2025 6:19:10 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:10 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:10 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:10 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:10 PM Executeur runLoop
+INFO: STAT: committed=75 / total=137
+déc. 09, 2025 6:19:12 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:12 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:12 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:12 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:12 PM Executeur runLoop
+INFO: STAT: committed=75 / total=138
+déc. 09, 2025 6:19:14 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:14 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:14 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:14 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:14 PM Executeur runLoop
+INFO: STAT: committed=75 / total=139
+déc. 09, 2025 6:19:16 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:16 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:16 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:16 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:16 PM Executeur runLoop
+INFO: STAT: committed=75 / total=140
+déc. 09, 2025 6:19:18 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:18 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:18 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:18 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:18 PM Executeur runLoop
+INFO: STAT: committed=75 / total=141
+déc. 09, 2025 6:19:20 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:20 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:20 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:20 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:20 PM Executeur runLoop
+INFO: STAT: committed=75 / total=142
+déc. 09, 2025 6:19:22 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:22 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:22 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:22 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:22 PM Executeur runLoop
+INFO: STAT: committed=75 / total=143
+déc. 09, 2025 6:19:24 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:24 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:24 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:24 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:24 PM Executeur runLoop
+INFO: STAT: committed=75 / total=144
+déc. 09, 2025 6:19:26 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:26 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:26 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:26 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:26 PM Executeur runLoop
+INFO: STAT: committed=75 / total=145
+déc. 09, 2025 6:19:28 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:28 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:28 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:28 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:28 PM Executeur runLoop
+INFO: STAT: committed=75 / total=146
+déc. 09, 2025 6:19:30 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:30 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:30 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:30 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:30 PM Executeur runLoop
+INFO: STAT: committed=75 / total=147
+déc. 09, 2025 6:19:32 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:32 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:32 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:32 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:32 PM Executeur runLoop
+INFO: STAT: committed=75 / total=148
+déc. 09, 2025 6:19:34 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:34 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:34 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:34 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:34 PM Executeur runLoop
+INFO: STAT: committed=75 / total=149
+déc. 09, 2025 6:19:36 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:36 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:36 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:36 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:36 PM Executeur runLoop
+INFO: STAT: committed=75 / total=150
+déc. 09, 2025 6:19:38 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:38 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:38 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:38 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:38 PM Executeur runLoop
+INFO: STAT: committed=75 / total=151
+déc. 09, 2025 6:19:40 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:40 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:40 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:40 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:40 PM Executeur runLoop
+INFO: STAT: committed=75 / total=152
+déc. 09, 2025 6:19:42 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:42 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:42 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:42 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:42 PM Executeur runLoop
+INFO: STAT: committed=75 / total=153
+déc. 09, 2025 6:19:44 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:44 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:44 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:44 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:44 PM Executeur runLoop
+INFO: STAT: committed=75 / total=154
+déc. 09, 2025 6:19:46 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:46 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:46 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:46 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:46 PM Executeur runLoop
+INFO: STAT: committed=75 / total=155
+déc. 09, 2025 6:19:48 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:48 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:48 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:48 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:48 PM Executeur runLoop
+INFO: STAT: committed=75 / total=156
+déc. 09, 2025 6:19:50 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:50 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:50 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:50 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:50 PM Executeur runLoop
+INFO: STAT: committed=75 / total=157
+déc. 09, 2025 6:19:52 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:52 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:52 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:52 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:52 PM Executeur runLoop
+INFO: STAT: committed=75 / total=158
+déc. 09, 2025 6:19:54 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:54 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:54 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:54 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:54 PM Executeur runLoop
+INFO: STAT: committed=75 / total=159
+déc. 09, 2025 6:19:56 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:19:56 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:56 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:56 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:56 PM Executeur runLoop
+INFO: STAT: committed=75 / total=160
+déc. 09, 2025 6:19:58 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:19:58 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:19:58 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:58 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:19:58 PM Executeur runLoop
+INFO: STAT: committed=75 / total=161
+déc. 09, 2025 6:20:00 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:20:00 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:00 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:00 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:00 PM Executeur runLoop
+INFO: STAT: committed=75 / total=162
+déc. 09, 2025 6:20:02 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:02 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:02 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:02 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:02 PM Executeur runLoop
+INFO: STAT: committed=75 / total=163
+déc. 09, 2025 6:20:04 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:04 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:04 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:04 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:04 PM Executeur runLoop
+INFO: STAT: committed=75 / total=164
+déc. 09, 2025 6:20:06 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:06 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:06 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:06 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:06 PM Executeur runLoop
+INFO: STAT: committed=75 / total=165
+déc. 09, 2025 6:20:08 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:08 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:08 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:08 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:08 PM Executeur runLoop
+INFO: STAT: committed=75 / total=166
+déc. 09, 2025 6:20:10 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:20:10 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:10 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:10 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:10 PM Executeur runLoop
+INFO: STAT: committed=75 / total=167
+déc. 09, 2025 6:20:12 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:12 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:12 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:12 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:12 PM Executeur runLoop
+INFO: STAT: committed=75 / total=168
+déc. 09, 2025 6:20:14 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:20:14 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:14 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:14 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:14 PM Executeur runLoop
+INFO: STAT: committed=75 / total=169
+déc. 09, 2025 6:20:16 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:16 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:16 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:16 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:16 PM Executeur runLoop
+INFO: STAT: committed=75 / total=170
+déc. 09, 2025 6:20:18 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:20:18 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:18 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:18 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:18 PM Executeur runLoop
+INFO: STAT: committed=75 / total=171
+déc. 09, 2025 6:20:20 PM Executeur runLoop
+INFO: Réaction choisie : 2A + 2B -> 3C
+déc. 09, 2025 6:20:20 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:20 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:20 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:20 PM Executeur runLoop
+INFO: STAT: committed=75 / total=172
+déc. 09, 2025 6:20:22 PM Executeur runLoop
+INFO: Réaction choisie : 1C + 1D -> 1E
+déc. 09, 2025 6:20:22 PM Executeur runLoop
+INFO: PREPARE refusé -> passage en ABORT
+déc. 09, 2025 6:20:22 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:22 PM Executeur runLoop
+INFO: ABORT envoyé
+déc. 09, 2025 6:20:22 PM Executeur runLoop
+INFO: STAT: committed=75 / total=173

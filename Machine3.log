@@ -1,0 +1,846 @@
+déc. 09, 2025 5:44:30 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine3 : 
+déc. 09, 2025 6:06:58 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine3 : 
+déc. 09, 2025 6:14:38 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:38 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:38 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:38 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 49
+déc. 09, 2025 6:14:38 PM Machine commit
+INFO: Ajouté : 1E : total = 51
+déc. 09, 2025 6:14:38 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:40 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:40 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:40 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:40 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 48
+déc. 09, 2025 6:14:40 PM Machine commit
+INFO: Ajouté : 1E : total = 52
+déc. 09, 2025 6:14:40 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:42 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:42 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:42 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:42 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 47
+déc. 09, 2025 6:14:42 PM Machine commit
+INFO: Ajouté : 1E : total = 53
+déc. 09, 2025 6:14:42 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:48 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:48 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:48 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:48 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 46
+déc. 09, 2025 6:14:48 PM Machine commit
+INFO: Ajouté : 1E : total = 54
+déc. 09, 2025 6:14:48 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:50 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:50 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:50 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:50 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 45
+déc. 09, 2025 6:14:50 PM Machine commit
+INFO: Ajouté : 1E : total = 55
+déc. 09, 2025 6:14:50 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:54 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:54 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:14:54 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:14:54 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 44
+déc. 09, 2025 6:14:54 PM Machine commit
+INFO: Ajouté : 1E : total = 56
+déc. 09, 2025 6:14:54 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:00 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:00 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:00 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:00 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 43
+déc. 09, 2025 6:15:00 PM Machine commit
+INFO: Ajouté : 1E : total = 57
+déc. 09, 2025 6:15:00 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:12 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:12 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:12 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:12 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 42
+déc. 09, 2025 6:15:12 PM Machine commit
+INFO: Ajouté : 1E : total = 58
+déc. 09, 2025 6:15:12 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:14 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:14 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:14 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:14 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 41
+déc. 09, 2025 6:15:14 PM Machine commit
+INFO: Ajouté : 1E : total = 59
+déc. 09, 2025 6:15:14 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:16 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:16 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:16 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:16 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 40
+déc. 09, 2025 6:15:16 PM Machine commit
+INFO: Ajouté : 1E : total = 60
+déc. 09, 2025 6:15:16 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:27 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:27 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:27 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:27 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 39
+déc. 09, 2025 6:15:27 PM Machine commit
+INFO: Ajouté : 1E : total = 61
+déc. 09, 2025 6:15:27 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:35 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:35 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:35 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:35 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 38
+déc. 09, 2025 6:15:35 PM Machine commit
+INFO: Ajouté : 1E : total = 62
+déc. 09, 2025 6:15:35 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:39 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:39 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:39 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:39 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 37
+déc. 09, 2025 6:15:39 PM Machine commit
+INFO: Ajouté : 1E : total = 63
+déc. 09, 2025 6:15:39 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:41 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:41 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:41 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:41 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 36
+déc. 09, 2025 6:15:41 PM Machine commit
+INFO: Ajouté : 1E : total = 64
+déc. 09, 2025 6:15:41 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:43 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:43 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:43 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:43 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 35
+déc. 09, 2025 6:15:43 PM Machine commit
+INFO: Ajouté : 1E : total = 65
+déc. 09, 2025 6:15:43 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:49 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:49 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:49 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:49 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 34
+déc. 09, 2025 6:15:49 PM Machine commit
+INFO: Ajouté : 1E : total = 66
+déc. 09, 2025 6:15:49 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:51 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:51 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:51 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:51 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 33
+déc. 09, 2025 6:15:51 PM Machine commit
+INFO: Ajouté : 1E : total = 67
+déc. 09, 2025 6:15:51 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:53 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:53 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:53 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:53 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 32
+déc. 09, 2025 6:15:53 PM Machine commit
+INFO: Ajouté : 1E : total = 68
+déc. 09, 2025 6:15:53 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:55 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:55 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:55 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:55 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 31
+déc. 09, 2025 6:15:55 PM Machine commit
+INFO: Ajouté : 1E : total = 69
+déc. 09, 2025 6:15:55 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:59 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:59 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:15:59 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:15:59 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 30
+déc. 09, 2025 6:15:59 PM Machine commit
+INFO: Ajouté : 1E : total = 70
+déc. 09, 2025 6:15:59 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:07 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:07 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:07 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:07 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 29
+déc. 09, 2025 6:16:07 PM Machine commit
+INFO: Ajouté : 1E : total = 71
+déc. 09, 2025 6:16:07 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:17 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:17 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:17 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:17 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 28
+déc. 09, 2025 6:16:17 PM Machine commit
+INFO: Ajouté : 1E : total = 72
+déc. 09, 2025 6:16:17 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:25 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:25 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:25 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:25 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 27
+déc. 09, 2025 6:16:25 PM Machine commit
+INFO: Ajouté : 1E : total = 73
+déc. 09, 2025 6:16:25 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:27 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:27 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:27 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:27 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 26
+déc. 09, 2025 6:16:27 PM Machine commit
+INFO: Ajouté : 1E : total = 74
+déc. 09, 2025 6:16:27 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:29 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:29 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:29 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:29 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 25
+déc. 09, 2025 6:16:29 PM Machine commit
+INFO: Ajouté : 1E : total = 75
+déc. 09, 2025 6:16:29 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:31 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:31 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:31 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:31 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 24
+déc. 09, 2025 6:16:31 PM Machine commit
+INFO: Ajouté : 1E : total = 76
+déc. 09, 2025 6:16:31 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:33 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:33 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:33 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:33 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 23
+déc. 09, 2025 6:16:33 PM Machine commit
+INFO: Ajouté : 1E : total = 77
+déc. 09, 2025 6:16:33 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:35 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:35 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:35 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:35 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 22
+déc. 09, 2025 6:16:35 PM Machine commit
+INFO: Ajouté : 1E : total = 78
+déc. 09, 2025 6:16:35 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:37 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:37 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:37 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:37 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 21
+déc. 09, 2025 6:16:37 PM Machine commit
+INFO: Ajouté : 1E : total = 79
+déc. 09, 2025 6:16:37 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:41 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:41 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:41 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:41 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 20
+déc. 09, 2025 6:16:41 PM Machine commit
+INFO: Ajouté : 1E : total = 80
+déc. 09, 2025 6:16:41 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:47 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:47 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:47 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:47 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 19
+déc. 09, 2025 6:16:47 PM Machine commit
+INFO: Ajouté : 1E : total = 81
+déc. 09, 2025 6:16:47 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:49 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:49 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:49 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:49 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 18
+déc. 09, 2025 6:16:49 PM Machine commit
+INFO: Ajouté : 1E : total = 82
+déc. 09, 2025 6:16:49 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:51 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:51 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:51 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:51 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 17
+déc. 09, 2025 6:16:51 PM Machine commit
+INFO: Ajouté : 1E : total = 83
+déc. 09, 2025 6:16:51 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:53 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:53 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:53 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:53 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 16
+déc. 09, 2025 6:16:53 PM Machine commit
+INFO: Ajouté : 1E : total = 84
+déc. 09, 2025 6:16:53 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:55 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:55 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:55 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:55 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 15
+déc. 09, 2025 6:16:55 PM Machine commit
+INFO: Ajouté : 1E : total = 85
+déc. 09, 2025 6:16:55 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:59 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:59 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:16:59 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:16:59 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 14
+déc. 09, 2025 6:16:59 PM Machine commit
+INFO: Ajouté : 1E : total = 86
+déc. 09, 2025 6:16:59 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:07 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:07 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:07 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:07 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 13
+déc. 09, 2025 6:17:07 PM Machine commit
+INFO: Ajouté : 1E : total = 87
+déc. 09, 2025 6:17:07 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:09 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:09 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:09 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:09 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 12
+déc. 09, 2025 6:17:09 PM Machine commit
+INFO: Ajouté : 1E : total = 88
+déc. 09, 2025 6:17:09 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:19 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:19 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:19 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:19 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 11
+déc. 09, 2025 6:17:19 PM Machine commit
+INFO: Ajouté : 1E : total = 89
+déc. 09, 2025 6:17:19 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:27 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:27 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:27 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:27 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 10
+déc. 09, 2025 6:17:27 PM Machine commit
+INFO: Ajouté : 1E : total = 90
+déc. 09, 2025 6:17:27 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:31 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:31 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:31 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:31 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 9
+déc. 09, 2025 6:17:31 PM Machine commit
+INFO: Ajouté : 1E : total = 91
+déc. 09, 2025 6:17:31 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:37 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:37 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:37 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:37 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 8
+déc. 09, 2025 6:17:37 PM Machine commit
+INFO: Ajouté : 1E : total = 92
+déc. 09, 2025 6:17:37 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:39 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:39 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:39 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:39 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 7
+déc. 09, 2025 6:17:39 PM Machine commit
+INFO: Ajouté : 1E : total = 93
+déc. 09, 2025 6:17:39 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:43 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:43 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:43 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:43 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 6
+déc. 09, 2025 6:17:43 PM Machine commit
+INFO: Ajouté : 1E : total = 94
+déc. 09, 2025 6:17:43 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:45 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:45 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:17:45 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:17:45 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 5
+déc. 09, 2025 6:17:45 PM Machine commit
+INFO: Ajouté : 1E : total = 95
+déc. 09, 2025 6:17:45 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:09 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:09 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:18:09 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:09 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 4
+déc. 09, 2025 6:18:09 PM Machine commit
+INFO: Ajouté : 1E : total = 96
+déc. 09, 2025 6:18:09 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:11 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:11 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:18:11 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:11 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 3
+déc. 09, 2025 6:18:11 PM Machine commit
+INFO: Ajouté : 1E : total = 97
+déc. 09, 2025 6:18:11 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:17 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:17 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:18:17 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:17 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 2
+déc. 09, 2025 6:18:17 PM Machine commit
+INFO: Ajouté : 1E : total = 98
+déc. 09, 2025 6:18:18 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:22 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:22 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:18:22 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:22 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 1
+déc. 09, 2025 6:18:22 PM Machine commit
+INFO: Ajouté : 1E : total = 99
+déc. 09, 2025 6:18:22 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:26 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:26 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [D]
+déc. 09, 2025 6:18:26 PM Machine commit
+INFO: COMMIT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:26 PM Machine commit
+INFO: Consommé : 1D : nouvelle quantité = 0
+déc. 09, 2025 6:18:26 PM Machine commit
+INFO: Ajouté : 1E : total = 100
+déc. 09, 2025 6:18:26 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:28 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:28 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:28 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:28 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:30 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:30 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:30 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:30 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:32 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:32 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:32 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:32 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:34 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:34 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:34 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:34 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:40 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:40 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:40 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:40 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:42 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:42 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:42 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:42 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:44 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:44 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:44 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:44 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:46 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:46 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:46 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:46 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:48 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:48 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:48 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:48 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:56 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:56 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:18:56 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:18:56 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:08 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:08 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:08 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:08 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:12 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:12 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:12 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:12 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:16 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:16 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:16 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:16 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:20 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:20 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:20 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:20 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:24 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:24 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:24 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:24 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:26 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:26 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:26 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:26 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:28 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:28 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:28 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:28 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:34 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:34 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:34 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:34 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:36 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:36 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:36 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:36 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:40 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:40 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:40 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:40 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:42 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:42 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:42 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:42 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:44 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:44 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:44 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:44 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:48 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:48 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:48 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:48 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:54 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:54 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:54 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:54 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:58 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:58 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:19:58 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:19:58 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:00 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:00 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:20:00 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:00 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:10 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:10 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:20:10 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:10 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:14 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:14 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:20:14 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:14 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:18 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:18 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:20:18 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:18 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:22 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:22 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour D
+déc. 09, 2025 6:20:22 PM Machine abort
+INFO: ABORT reçu pour réaction : 1C + 1D -> 1E
+déc. 09, 2025 6:20:22 PM Machine abort
+INFO: Verrous libérés.

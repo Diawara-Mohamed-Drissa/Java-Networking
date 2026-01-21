@@ -1,0 +1,856 @@
+déc. 09, 2025 5:42:43 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine1 : 
+déc. 09, 2025 5:56:03 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine1 : 
+déc. 09, 2025 5:59:22 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine1 : 
+déc. 09, 2025 6:08:30 PM Machine configureLogger
+INFO: 
+DÉMARRAGE DE Machine1 : 
+déc. 09, 2025 6:14:36 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:36 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:36 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:36 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 48
+déc. 09, 2025 6:14:36 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 48
+déc. 09, 2025 6:14:36 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:44 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:44 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:44 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:44 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 46
+déc. 09, 2025 6:14:44 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 46
+déc. 09, 2025 6:14:44 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:46 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:46 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:46 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:46 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 44
+déc. 09, 2025 6:14:46 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 44
+déc. 09, 2025 6:14:46 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:52 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:52 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:52 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:52 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 42
+déc. 09, 2025 6:14:52 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 42
+déc. 09, 2025 6:14:52 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:56 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:56 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:56 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:56 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 40
+déc. 09, 2025 6:14:56 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 40
+déc. 09, 2025 6:14:56 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:14:58 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:58 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:14:58 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:14:58 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 38
+déc. 09, 2025 6:14:58 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 38
+déc. 09, 2025 6:14:58 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:02 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:02 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:02 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:02 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 36
+déc. 09, 2025 6:15:02 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 36
+déc. 09, 2025 6:15:02 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:04 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:04 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:04 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:04 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 34
+déc. 09, 2025 6:15:04 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 34
+déc. 09, 2025 6:15:04 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:06 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:06 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:06 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:06 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 32
+déc. 09, 2025 6:15:06 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 32
+déc. 09, 2025 6:15:06 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:08 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:08 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:08 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:08 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 30
+déc. 09, 2025 6:15:08 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 30
+déc. 09, 2025 6:15:08 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:10 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:10 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:10 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:10 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 28
+déc. 09, 2025 6:15:10 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 28
+déc. 09, 2025 6:15:10 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:18 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:18 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:18 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:18 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 26
+déc. 09, 2025 6:15:18 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 26
+déc. 09, 2025 6:15:18 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:20 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:20 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:20 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:20 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 24
+déc. 09, 2025 6:15:20 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 24
+déc. 09, 2025 6:15:20 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:22 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:22 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:23 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:23 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 22
+déc. 09, 2025 6:15:23 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 22
+déc. 09, 2025 6:15:23 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:25 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:25 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:25 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:25 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 20
+déc. 09, 2025 6:15:25 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 20
+déc. 09, 2025 6:15:25 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:29 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:29 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:29 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:29 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 18
+déc. 09, 2025 6:15:29 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 18
+déc. 09, 2025 6:15:29 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:31 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:31 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:31 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:31 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 16
+déc. 09, 2025 6:15:31 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 16
+déc. 09, 2025 6:15:31 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:33 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:33 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:33 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:33 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 14
+déc. 09, 2025 6:15:33 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 14
+déc. 09, 2025 6:15:33 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:37 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:37 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:37 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:37 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 12
+déc. 09, 2025 6:15:37 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 12
+déc. 09, 2025 6:15:37 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:45 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:45 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:45 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:45 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 10
+déc. 09, 2025 6:15:45 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 10
+déc. 09, 2025 6:15:45 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:47 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:47 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:47 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:47 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 8
+déc. 09, 2025 6:15:47 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 8
+déc. 09, 2025 6:15:47 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:15:57 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:57 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:15:57 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:15:57 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 6
+déc. 09, 2025 6:15:57 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 6
+déc. 09, 2025 6:15:57 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:01 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:01 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:16:01 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:01 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 4
+déc. 09, 2025 6:16:01 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 4
+déc. 09, 2025 6:16:01 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:03 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:03 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:16:03 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:03 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 2
+déc. 09, 2025 6:16:03 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 2
+déc. 09, 2025 6:16:03 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:05 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:05 PM Machine prepare
+INFO: ACCEPTÉ : ressources verrouillées [A, B]
+déc. 09, 2025 6:16:05 PM Machine commit
+INFO: COMMIT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:05 PM Machine commit
+INFO: Consommé : 2A : nouvelle quantité = 0
+déc. 09, 2025 6:16:05 PM Machine commit
+INFO: Consommé : 2B : nouvelle quantité = 0
+déc. 09, 2025 6:16:05 PM Machine commit
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:09 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:09 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:09 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:09 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:11 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:11 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:11 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:11 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:13 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:13 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:13 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:13 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:15 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:15 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:15 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:15 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:19 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:19 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:19 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:19 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:21 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:21 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:21 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:21 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:23 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:23 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:23 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:23 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:39 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:39 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:39 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:39 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:43 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:43 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:43 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:43 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:45 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:45 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:45 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:45 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:16:57 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:57 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:16:57 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:16:57 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:01 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:01 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:01 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:01 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:03 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:03 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:03 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:03 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:05 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:05 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:05 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:05 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:11 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:11 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:11 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:11 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:13 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:13 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:13 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:13 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:15 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:15 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:15 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:15 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:17 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:17 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:17 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:17 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:21 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:21 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:21 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:21 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:23 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:23 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:23 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:23 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:25 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:25 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:25 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:25 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:29 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:29 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:29 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:29 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:33 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:33 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:33 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:33 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:35 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:35 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:35 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:35 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:41 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:41 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:41 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:41 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:47 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:47 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:47 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:47 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:49 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:49 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:49 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:49 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:51 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:51 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:51 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:51 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:53 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:53 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:53 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:53 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:55 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:55 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:55 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:55 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:57 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:57 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:57 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:57 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:17:59 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:59 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:17:59 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:17:59 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:01 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:01 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:01 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:01 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:03 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:03 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:03 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:03 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:05 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:05 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:05 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:05 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:07 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:07 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:07 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:07 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:13 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:13 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:13 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:13 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:15 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:15 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:15 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:15 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:19 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:19 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:19 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:19 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:24 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:24 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:24 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:24 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:36 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:36 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:36 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:36 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:38 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:38 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:38 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:38 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:50 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:50 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:50 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:50 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:52 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:52 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:52 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:52 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:54 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:54 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:54 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:54 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:18:58 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:58 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:18:58 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:18:58 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:00 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:00 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:00 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:00 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:02 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:02 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:02 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:02 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:04 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:04 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:04 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:04 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:06 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:06 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:06 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:06 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:10 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:10 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:10 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:10 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:14 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:14 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:14 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:14 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:18 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:18 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:18 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:18 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:22 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:22 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:22 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:22 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:30 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:30 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:30 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:30 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:32 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:32 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:32 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:32 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:38 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:38 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:38 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:38 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:46 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:46 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:46 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:46 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:50 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:50 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:50 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:50 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:52 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:52 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:52 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:52 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:19:56 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:56 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:19:56 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:19:56 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:02 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:02 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:02 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:02 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:04 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:04 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:04 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:04 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:06 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:06 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:06 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:06 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:08 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:08 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:08 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:08 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:12 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:12 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:12 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:12 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:16 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:16 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:16 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:16 PM Machine abort
+INFO: Verrous libérés.
+déc. 09, 2025 6:20:20 PM Machine prepare
+INFO: PREPARE reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:20 PM Machine prepare
+INFO: REFUS : quantité insuffisante pour A
+déc. 09, 2025 6:20:20 PM Machine abort
+INFO: ABORT reçu pour réaction : 2A + 2B -> 3C
+déc. 09, 2025 6:20:20 PM Machine abort
+INFO: Verrous libérés.
